@@ -1,1 +1,1 @@
-* 
+Thanks Flaxbeard and TwistedGate for [ImmersivePetroleum](https://github.com/TwistedGate/ImmersivePetroleum), and BluSunrize for [ImmersiveEngineering](https://github.com/BluSunrize/ImmersiveEngineering)
