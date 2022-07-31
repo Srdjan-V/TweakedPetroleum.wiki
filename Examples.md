@@ -1,7 +1,10 @@
+# Importing 
+
 `import mods.TweakedPetroleum.TweakedReservoir;`
 
 Use this to import TweakedReservoir
 
+# registerPowerUsage
 
 `TweakedReservoir.registerPowerUsage(0, 16000, 1024);`
 
@@ -12,6 +15,7 @@ A power tier 0, with a capacity of `16.000` and a consumption of `1.024 RF/t`
 
 A power tier 1, with a capacity of `160.000` and a consumption of `10.240 RF/t`
 
+# registerReservoir
 
 `TweakedReservoir.registerReservoir("Desert Oil Reservoir", <liquid:oil>, 15000000, 30000000, 25 , 50, 5, 0,
 	[], [0], [], ["SANDY","HOT"]);`
