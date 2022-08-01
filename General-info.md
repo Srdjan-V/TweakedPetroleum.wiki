@@ -33,4 +33,6 @@ PowerUsage tier must start from 0, and at least one must be registered or the co
 
 PowerUsage capacity can not be smaller than 1
 
+PowerUsage capacity can not be equal to Max int (2,147,483,647)
+
 PowerUsage capacity can not be smaller than rft
