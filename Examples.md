@@ -20,8 +20,8 @@ A power tier 1, with a capacity of `160.000` and a consumption of `10.240 RF/t`
 `TweakedReservoir.registerReservoir("Desert Oil Reservoir", <liquid:oil>, 15000000, 30000000, 25 , 50, 5, 0,
 	[], [0], [], ["SANDY","HOT"]);`
 
-This reservoir will consume `1.024 RF/t` and will pump fluid at a rate of `50 mb/t` until drained, after with it will produce `25 mb/t` consistently. 
+This reservoir will consume `1.024 RF/t` and will pump fluid at a rate of `50 mb/t` until drained, after witch it will produce `25 mb/t` consistently. 
  
 `TweakedReservoir.registerReservoir("Deep Ocean Oil Reservoir", <liquid:oil>, 15000000, 30000000, 100 , 500, 5, 1,
 	[], [0], [], ["OCEAN","WET"]);`
-This reservoir will consume `10.240 RF/t` and will pump fluid at a rate of `500mb/t` until drained, after with it will produce `100 mb/t` consistently. 
+This reservoir will consume `10.240 RF/t` and will pump fluid at a rate of `500mb/t` until drained, after witch it will produce `100 mb/t` consistently. 
