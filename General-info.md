@@ -2,7 +2,7 @@
 
 By default the game will crash if the scripts are not configured properly, this is to prevent loss of fluid chunks.
 
-The mod disabled the default reservoir loading (this can be enabled but it will cause the  unintended behaviors like fluid not pumping)
+The mod disabled the default reservoir loading (this can be enabled but it will cause unintended behaviors like fluid not pumping)
 You should use this as a starting [template](https://github.com/Srdjan-V/TweakedPetroleum/blob/master/examples/default.zs), this is the equivalent for the default reservoir config. 
 
 # Tweaked Reservoirs
