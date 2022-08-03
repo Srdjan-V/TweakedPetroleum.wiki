@@ -2,6 +2,8 @@
 
 By default the game will crash if the scripts are not configured properly, a option exist to somewhat disable this but will introduce unintended behavior like fluid not pumping. This is to prevent loss of fluid chunks, you will see why below.
 
+You should also use this as a starting [template](https://github.com/Srdjan-V/TweakedPetroleum/blob/master/examples/default.zs), this is the replacement for the default reservoir config. This is needed since the mod disables the default reservoir loading (this can be enabled but it will cause the unintended behavior mention above)
+
 # Tweaked Reservoirs
 For the default Reservoirs configs visit [Immersive Petroleum's wiki](https://github.com/TwistedGate/ImmersivePetroleum/wiki/%5B1.12.2-And-Older%5D-Modpack-Developers#fluid-reservoirs)
 
